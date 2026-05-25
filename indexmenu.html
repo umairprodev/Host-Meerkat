@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta author="HostMeerkat.co.uk">
+    <title>HostMeerkat</title>
+
+    <!-- SEO for Homepage -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:locale" content="en_us"/>
+    <meta name="og:description" content="" />
+    <meta name="keywords" content="">
+    <meta name="theme-color" content="#2b2f32"/>
+    <meta property="og:site_name" content="HostType Hosting"/>
+    <meta property="og:url" content=""/>
+    <meta name="og:image" content=""/>
+    <meta name="og:image:width" content="1200">
+    <meta name="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.png"/>
+
+    <!-- Bootstrap v5.2.1 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT" crossorigin="anonymous">
+        
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Poppins Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"> 
+
+    <!-- OWL Slider v2.3.4 -->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <!--fontawsome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" type="text/css" href="assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/custom.css">
+       <style>
+ 
+
+
+</style>
+
+
+<link rel="stylesheet" href="assets/css/responsive-navbar-fixes.css">
+</head>
+<body>
+    <!-- Sale Banner -->
+    <div class="sale_banner">
+    <div class="container-fluid container-custom">
+        <div class="row d-flex justify-content-between">
+            <div class="col-lg-4 d-flex align-items-center">
+                <div class="d-flex align-items-center mr-auto sale_banner-left">
+                    <span class="sale-l">15% Discount off First month</span>
+                </div>
+            </div>
+            <div class="col-lg-4 d-flex align-items-center">
+                <div class="d-flex align-items-center mx-auto sale_banner-center">
+                    <div class="text-center">
+                        <h6 class="sale-i my-0 mx-2"><span id="sale-d" class="mr-1"></span>Days</h6>
+                    </div>
+                    <div class="text-center">
+                        <h6 class="sale-i my-0 mx-2"><span id="sale-h" class="mr-1"></span>Hours</h6>
+                    </div>
+                    <div class="text-center">
+                        <h6 class="sale-i my-0 mx-2"><span id="sale-m" class="mr-1"></span>Minutes</h6>
+                    </div>
+                    <div class="text-center">
+                        <h6 class="sale-i my-0 mx-2"><span id="sale-s" class="mr-1"></span>Seconds</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 d-flex justify-content-between">
+                <div class="d-flex align-items-center ms-auto sale_banner-right">
+                    <div class="sale-r" id="btnCode"><i class="fa-solid fa-paperclip"></i><span id="couponCode">Type15</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>    
+    <div class="object_1 text-center">
+        <img src="assets/images/vector_object_1.png" class="img-fluid">
+    </div>
+    
+    <!-- Navbar -->
+    <nav id="fixedR" class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid container-custom">
+        <a class="navbar-brand text-white" href="index.html">
+            <div class="d-flex">
+                <img class="mr-2" src="assets/images/logo.png">
+                <h2 class="mb-0 d-flex align-items-center">Host<span>Meerkat</span></h2>
+            </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarType" aria-controls="navbarType" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-start-lg" tabindex="-1" id="navbarType" aria-labelledby="navbarType">
+            <div class="offcanvas-header d-flex d-lg-none">
+                <div class="d-flex">
+                    <img class="mr-2" src="assets/images/logo.png">
+                    <h2 class="mb-0 d-flex align-items-center">Host<span>Meerkat</span></h2>
+                </div>
+            </div>
+            <div class="offcanvas-body p-lg-0">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">UK Servers</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="index.html#" data-bs-toggle="dropdown">Hosting</a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item text-white" href="web-hosting.html">Web Hosting <span class="d-block">UK servers</span></a></li>
+                          <li><a class="dropdown-item text-white" href="index.html">Reseller Hosting <span class="d-block">UK Resellers</span></a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About us</a>
+                    </li>
+                    <div class="button">
+                        <div class="dropdown">
+                            <a href="index.html#" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="assets/images/user.svg"> Login</a>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="#">
+                                <li><a class="dropdown-item text-white" href="https://hostmeerkat.net/clients/login">Client Area <span class="d-block">Billing and Support</span></a></li>
+                                <li><a class="dropdown-item text-white" href="index.html#">Web Panel <span class="d-block">cPanel Management</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
+    <!-- Header -->
+    <div class="header">
+        <div class="container-fluid container-custom">
+            <div class="row d-flex justify-content-between">
+                <div class="col-lg-6 d-flex align-items-center">
+                    <div>
+                        <h2 class="header_h2 mb-2">High-Speed & <span class="blue">Reliable</span> Web Hosting</h2>
+                        <p class="header_p mb-4">Power your website with SSD-powered hosting servers, blazing-fast load speeds, instant deployment, and complete administrative control — built for performance, security, and scalability.</p>
+                        <div class="button">
+                            <a href="web-hosting.html" class="btn">View Plans <img src="assets/images/arrow-right.svg"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 header_img">
+                    <img src="assets/images/vector_object_gamer.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features -->
+      <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6">
+          <div class="feature-card">
+            <div
+              class="icon-box icon-orange d-flex justify-content-center align-items-center"
+            >
+              <i class="bi bi-lightning-charge fs-5"></i>
+            </div>
+            <h4 class="feature-title">Ultra Fast</h4>
+            <p class="feature-text">
+              Super fast performance for seamless website speed.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="feature-card">
+            <div
+              class="icon-box icon-green d-flex justify-content-center align-items-center"
+            >
+              <i class="bi bi-shield-lock fs-5"></i>
+            </div>
+            <h4 class="feature-title">99% Network Uptime</h4>
+            <p class="feature-text">
+              Reliable connectivity, 99% Network uptime, ensuring seamless
+              online operations.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="feature-card">
+            <div
+              class="icon-box icon-blue d-flex justify-content-center align-items-center"
+            >
+              <i class="bi bi-globe fs-5"></i>
+            </div>
+            <h4 class="feature-title">Data Protection</h4>
+            <p class="feature-text">
+              Protecting sensitive data with rigorous security measures to
+              prevent unauthorized access.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="feature-card">
+            <div
+              class="icon-box icon-purple d-flex justify-content-center align-items-center"
+            >
+              <i class="bi bi-headset fs-5"></i>
+            </div>
+            <h4 class="feature-title">24/7 Tech Support</h4>
+            <p class="feature-text">
+              Continuous support ensures swift resolution of technical issues
+              anytime, anywhere.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game Products -->
+    <div class="reviews py-5">
+       <div class="products pt-5 ">
+        <div class="container-fluid container-custom">
+             <section class="pricing-section pt-5 pt-md-0" id="pricing">
+        <div class="container">
+
+            <div class="row mb-4">
+                <div class="col-lg-7 mx-auto text-center">
+                    <h2 class="heading-xl text-white mb-3">Choose Your Perfect Plan</h2>
+                    <p class="text-muted-custom mx-auto" style="max-width: 600px;">
+                        Flexible pricing options designed to scale with your business
+                    </p>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-center align-items-center gap-3 mb-5 position-relative">
+                <ul class="nav nav-pills pricing-toggle p-1" id="pricingTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active toggle-btn" id="monthly-tab" data-bs-toggle="pill"
+                            data-bs-target="#monthly" type="button" role="tab">Monthly</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link toggle-btn" id="yearly-tab" data-bs-toggle="pill"
+                            data-bs-target="#yearly" type="button" role="tab">Yearly</button>
+                    </li>
+                </ul>
+                <span
+                    class="badge bg-success bg-opacity-25 text-success border border-success border-opacity-25 rounded-pill px-2 py-1"
+                    style="font-size: 0.75rem;">
+                    -17% Off
+                </span>
+            </div>
+
+            <div class="tab-content" id="pricingTabContent">
+
+                <div class="tab-pane fade show active" id="monthly" role="tabpanel">
+                    <div class="row row-gap-5 g-lg-4 gap-5 gap-md-0 justify-content-center ">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="pricing-card">
+                                <h4 class="text-white fw-bold mb-1">Starter</h4>
+                                <p class="text-muted-custom small mb-4">Perfect for personal websites</p>
+                                <div class="price-wrapper mb-4">
+                                    <span class="h1 fw-bold text-white">£ 5</span><span>/month</span>
+                                </div>
+                                <ul class="features-list list-unstyled mb-5">
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> 10 GB NVMe SSD Storage
+                                    </li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> 100 GB Bandwidth</li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> 1 Website</li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> 24/7 Support</li>
+                                </ul>
+                                <a href="https://hostmeerkat.co.uk/clients/store/uk-hosting-uk-server-london/uk-starter-10"
+                                    class="btn btn-outline-custom w-100 mt-auto">Order Now</a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6 ">
+                            <div class="pricing-card featured">
+                                <div class="featured-badge"><i class="bi bi-stars"></i> Most Popular</div>
+                                <h4 class="text-white fw-bold mb-1">Business</h4>
+                                <p class="text-muted-custom small mb-4">Ideal for growing businesses</p>
+                                <div class="price-wrapper mb-4">
+                                    <span class="h1 fw-bold text-white">£ 12</span><span>/month</span>
+                                </div>
+                                <ul class="features-list list-unstyled mb-5">
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> 30 GB NVMe SSD Storage
+                                    </li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> Unlimited Bandwidth
+                                    </li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> 5 Websites</li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> Daily Backups</li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> Priority Support</li>
+                                </ul>
+                                <a href="https://hostmeerkat.co.uk/clients/store/uk-hosting-uk-server-london/uk-business-30gb"
+                                    class="btn btn-gradient w-100 mt-auto">Order Now</a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6 pt-lg-0 pt-md-5">
+                            <div class="pricing-card">
+                                <h4 class="text-white fw-bold mb-1">Pro</h4>
+                                <p class="text-muted-custom small mb-4">For high-traffic websites</p>
+                                <div class="price-wrapper mb-4">
+                                    <span class="h1 fw-bold text-white">£ 21</span><span>/month</span>
+                                </div>
+                                <ul class="features-list list-unstyled mb-5">
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> 60 GB NVMe SSD Storage
+                                    </li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> Unlimited Everything
+                                    </li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> Dedicated IP</li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> Advanced Security</li>
+                                </ul>
+                                <a href="https://hostmeerkat.co.uk/clients/store/uk-hosting-uk-server-london/uk-pro-60"
+                                    class="btn btn-outline-custom w-100 mt-auto">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="yearly" role="tabpanel">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="pricing-card">
+                                <h4 class="text-white fw-bold mb-1">Starter</h4>
+                                <p class="text-muted-custom small mb-4">Perfect for personal websites</p>
+                                <div class="price-wrapper mb-4">
+                                    <span class="h1 fw-bold text-white">£ 50</span><span class="text-muted">/year</span>
+                                </div>
+                                <ul class="features-list list-unstyled mb-5">
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> 10 GB NVMe SSD Storage
+                                    </li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> 1 Website</li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> 24/7 Support</li>
+                                </ul>
+                                <a href="https://hostmeerkat.co.uk/clients/store/uk-hosting-uk-server-london/uk-starter-10"
+                                    class="btn btn-outline-custom w-100 mt-auto">Order Now</a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="pricing-card featured">
+                                <div class="featured-badge"><i class="bi bi-stars"></i> Most Popular</div>
+                                <h4 class="text-white fw-bold mb-1">Business</h4>
+                                <p class="text-muted-custom small mb-4">Ideal for growing businesses</p>
+                                <div class="price-wrapper mb-4">
+                                    <span class="h1 fw-bold text-white">£ 120</span><span
+                                        class="text-muted">/year</span>
+                                </div>
+                                <ul class="features-list list-unstyled mb-5">
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> 30 GB NVMe SSD Storage
+                                    </li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> Unlimited Bandwidth
+                                    </li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> Daily Backups</li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> Priority Support</li>
+                                </ul>
+                                <a href="https://hostmeerkat.co.uk/clients/store/uk-hosting-uk-server-london/uk-business-30gb"
+                                    class="btn btn-gradient w-100 mt-auto">Order Now</a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="pricing-card">
+                                <h4 class="text-white fw-bold mb-1">Pro</h4>
+                                <p class="text-muted-custom small mb-4">For high-traffic websites</p>
+                                <div class="price-wrapper mb-4">
+                                    <span class="h1 fw-bold text-white">£ 250</span><span
+                                        class="text-muted">/year</span>
+                                </div>
+                                <ul class="features-list list-unstyled mb-5">
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> 60 GB NVMe SSD Storage
+                                    </li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> Dedicated IP</li>
+                                    <li><i class="bi bi-check-circle-fill me-2 text-primary"></i> Advanced Security</li>
+                                </ul>
+                                <a href="https://hostmeerkat.co.uk/clients/store/uk-hosting-uk-server-london/uk-pro-60"
+                                    class="btn btn-outline-custom w-100 mt-auto">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 container-md">
+        <div class="container-fluid ">
+        <div class="row footer_links">
+            <div class="col-md-8">
+                <div class="row">
+                    <div class="col-sm-4">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="web-hosting.html">Web Hosting</a></li>
+                            <li><a href="vps-hosting.html">Reseller Hosting</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-sm-4">
+                        <h4>Useful links</h4>
+                        <ul>
+                           
+                            <li><a href="index.html#">Client Portal</a></li>
+                          
+                        </ul>
+                    </div>
+                    <div class="col-sm-4">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About us</a></li>
+                            <li><a href="index.html#">Contact us</a></li>
+                            <li><a href="terms-of-service.html">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 footer_about  ">
+                <div class="d-flex mb-2">
+                    <img class="mr-2" src="assets/images/logo.png">
+                    <h2 class="mb-0 d-flex align-items-center">Host<span>Meerkat</span></h2>
+                </div>
+            </div>
+
+</footer>
+<div class="footer_bottom py-2 pt-3 pb-3 container-md">
+    <div class="container-fluid container-custom">
+        <div class="row d-flex justify-content-between">
+            <div class="col-lg-6 col-sm-4 d-flex justify-content-between">
+                <div class="d-flex align-items-center me-auto footer-right">
+                    <img src="assets/images/paymethod.png" height="30">
+                </div>
+            </div>
+            <div class="col-lg-6 col-sm-8 d-flex align-items-center">
+                <div class="d-flex align-items-center ms-auto footer-left pt-md-0 pt-4 ">
+                    <p class="mb-0">&copy; 2020-2024 HostType.com All Rights Reserved.</p>
+                </div>
+            </div>
+            
+
+             <script>
+
+</script>
+  
+
+            
+    <!-- Jquery v3.6.1 -->
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js" integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap v5.2.1 -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-u1OknCvxWvY5kfmNBILK2hRnQC3Pr17a+RTT6rIHI7NnikvbZlHgTPOOmMi466C8" crossorigin="anonymous"></script>
+
+    <!-- OWL Slider v2.3.4 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <!-- Sweet Alert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Web Site Cookie -->
+    <script src="https://cdn.websitepolicies.io/lib/cookieconsent/cookieconsent.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="./assets/js/custom.js"></script>
+  
+    <script>
+    // Products  //
+    jQuery("#products").owlCarousel({autoplay:!1,rewind:!0,margin:20,mouseDrag:!1,nav:!0,dots:!1,navText:['<span class="btn" aria-label="Previous">Previous</span>','<span class="btn" aria-label="Next">Next</span>'],lazyLoad:!0,responsive:{0:{items:1},576:{items:2},768:{items:2},1024:{items:3},1366:{items:4}}});
+    // Reviews //
+    jQuery("#reviews").owlCarousel({autoplay:!0,rewind:!0,margin:20,mouseDrag:!0,nav:!1,dots:!1,lazyLoad:!0,responsive:{0:{items:1},576:{items:2},768:{items:2},1024:{items:3},1366:{items:3}}});
+    </script>
+</body>
+</html>
